@@ -28,7 +28,7 @@ void main() {
         block_y[i] = rand() % (SCREEN_HEIGHT - 1);
         block_dx[i] = (rand() % 2 == 0) ? 1 : -1; 
         block_dy[i] = (rand() % 2 == 0) ? 1 : -1; 
-        block_char[i] = 6;
+        block_char[i] = 15;
         block_attr[i] = 26;
     }
 
